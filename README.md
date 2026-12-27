@@ -1,4 +1,4 @@
-# AudioGuard 🎵
+# AudioGuard 
 
 Audio plagiarism detection + AI-generated (deepfake) voice detection —
 the audio chapter of the text → image → audio series
