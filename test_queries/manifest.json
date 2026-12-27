@@ -1,0 +1,26 @@
+{
+  "query_01_offset.wav": {
+    "source": "ref_01_melody.wav",
+    "transformation": "time offset (+1.5 s)"
+  },
+  "query_02_noise.wav": {
+    "source": "ref_02_rhythm.wav",
+    "transformation": "added white noise (SNR 10 dB)"
+  },
+  "query_03_quiet.wav": {
+    "source": "ref_03_chords.wav",
+    "transformation": "volume reduced (x0.25)"
+  },
+  "query_04_speed.wav": {
+    "source": "ref_04_chirps.wav",
+    "transformation": "playback speed x1.15"
+  },
+  "query_05_lowpass.wav": {
+    "source": "ref_05_bass.wav",
+    "transformation": "low-pass filter (400 Hz)"
+  },
+  "query_06_unrelated.wav": {
+    "source": null,
+    "transformation": "unrelated content: speech-like voiced signal"
+  }
+}

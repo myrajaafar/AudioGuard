@@ -1,0 +1,15 @@
+Real speech samples - LibriSpeech dev-clean (CC BY 4.0)
+https://www.openslr.org/12
+fetched via https://huggingface.co/datasets/openslr/librispeech_asr
+
+real_01.wav | LibriSpeech dev-clean | speaker 2277 | 2277-149896-0000
+    text: HE WAS IN A FEVERED STATE OF MIND OWING TO THE BLIGHT HIS WIFE'S ACTION THREATENED TO CAST UPON HIS ENTIRE FUTURE
+real_02.wav | LibriSpeech dev-clean | speaker 5536 | 5536-43363-0017
+    text: AT ANOTHER TIME WHEN I WAS FOURTEEN YEARS OLD WE HAD JUST LEFT FORT ELLIS ON THE ASSINIBOINE RIVER AND MY YOUNGEST UNCLE HAD SELECTED A FINE SPOT FOR OUR NIGHT CAMP
+real_03.wav | LibriSpeech dev-clean | speaker 7850 | 7850-286674-0007
+    text: WELL OUR LOWER LIPS ANYWAY ANSWERED THE NYMPH
+real_04.wav | LibriSpeech dev-clean | speaker 5694 | 5694-64029-0004
+    text: THE YANKEE PICKET LINES WERE NOT A HALF MILE OFF
+
+AI-generated speech samples - Google Translate neural TTS
+generated with the gTTS library (https://gtts.readthedocs.io)
